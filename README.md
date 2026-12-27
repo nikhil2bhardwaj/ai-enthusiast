@@ -111,10 +111,3 @@ Revisit the remaining ~85% of `10. Cybersecurity-Complete-Course-Notes.html` **o
 * **Networking & Infra:** Subnetting drills, DNS/DHCP/ARP spoofing, Wireless WEP/WPA2/WPA3, Firewalls/VPNs (Modules 1 N1–2, 5)
 * **Blue Team Forensics:** Splunk Free SPL labs, Snort PCAPs, NIST SP 800-61 Rev. 3 IR playbooks, Autopsy disk forensics, Volatility 3 memory forensics (Modules 6–7)
 * **Offensive & Certs:** GoPhish campaigns, Nessus/OpenVAS, Metasploit, Hashcat/John/Hydra, LinPEAS/WinPEAS privesc, picoCTF/OverTheWire/HTB, and **CompTIA Security+ SY0-701** prep (Modules 8, 10, 12, 13)
-
----
-
-## Deliberately Deferred & Quick India Packaging Notes (Late 2026)
-* **Skipped for 15 hrs/wk focus:** `rohitg00` Phases 00–09, `llm.c`, full Stanford CS336 kernel builds, Ilya's 30 papers linearly, Kubernetes/multi-node GPU ops, and weekly wrapper frameworks beyond **Pydantic AI** + **LangGraph**.
-* **Windows Code Signing (India):** Azure Artifact Signing does not issue Public Trust certs for India-based entities/individuals. Once cumulative software revenue crosses `$2,500–$3,000`, budget **~$350–$450/yr** for Apple Developer (`$99/yr`) + a Standard OV cert (`SSL.com OV` or `Certum Standard`), or distribute via Microsoft Store MSIX (`$0` signing).
-* **Resume Positioning:** **`Founder & Independent AI Systems Engineer`** backed by 5 public, `pytest`-verified, security-hardened GitHub repos and shipped local-first software.
