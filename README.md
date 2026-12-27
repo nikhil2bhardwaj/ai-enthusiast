@@ -111,3 +111,7 @@ Revisit the remaining ~85% of `10. Cybersecurity-Complete-Course-Notes.html` **o
 * **Networking & Infra:** Subnetting drills, DNS/DHCP/ARP spoofing, Wireless WEP/WPA2/WPA3, Firewalls/VPNs (Modules 1 N1–2, 5)
 * **Blue Team Forensics:** Splunk Free SPL labs, Snort PCAPs, NIST SP 800-61 Rev. 3 IR playbooks, Autopsy disk forensics, Volatility 3 memory forensics (Modules 6–7)
 * **Offensive & Certs:** GoPhish campaigns, Nessus/OpenVAS, Metasploit, Hashcat/John/Hydra, LinPEAS/WinPEAS privesc, picoCTF/OverTheWire/HTB, and **CompTIA Security+ SY0-701** prep (Modules 8, 10, 12, 13)
+
+---
+## Complete Playlist for Youtube Links mentioned in PDF
+https://youtube.com/playlist?list=PLNluy3ge-Y5Q&si=LKbxjYcxrq3_e1dP
